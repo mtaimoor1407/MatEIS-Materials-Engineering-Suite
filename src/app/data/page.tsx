@@ -160,9 +160,9 @@ export default function DataPage() {
         }
       />
 
-      <Notice variant="warning" className="mb-6">
+      <p className="mb-6 text-xs leading-relaxed text-[var(--ink-3)]">
         {SITE_CONFIG.disclaimers.textbook} Check each row against its cited source, then tick Verified.
-      </Notice>
+      </p>
 
       <div className="mb-6 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
         <div className="w-full sm:w-96">
