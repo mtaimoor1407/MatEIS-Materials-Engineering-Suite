@@ -39,3 +39,8 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# local build prompt / agent notes
+AGENTS.md
+MatEIS_BUILD_PROMPT.md
+Microsoft/
