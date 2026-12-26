@@ -40,6 +40,11 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
+# local build prompt / agent notes / stray cache
+AGENTS.md
+MatEIS_BUILD_PROMPT.md
+Microsoft/
+
 # local build prompt / agent notes
 AGENTS.md
 MatEIS_BUILD_PROMPT.md
