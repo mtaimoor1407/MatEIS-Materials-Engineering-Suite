@@ -13,9 +13,9 @@ export const SITE_CONFIG = {
   },
   /** Update these entries with your actual team members before final submission. */
   team: [
-    { name: "Team Member 1", role: "Lead & Phase Diagrams (Session 2024)" },
-    { name: "Team Member 2", role: "Materials Selection & Data (Session 2023)" },
-    { name: "Team Member 3", role: "Corrosion & Documentation (Session 2026)" },
+    { name: "Muhammad Usman", role: "Lead & Phase Diagrams (Session 2024)" },
+    { name: "Ahmad Javed", role: "Materials Selection & Data (Session 2023)" },
+    { name: "Muhammad Usman", role: "Corrosion & Documentation (Session 2026)" },
   ],
   links: {
     github: "https://github.com/mtaimoor1407/MatEIS-Materials-Engineering-Suite",
