@@ -1,0 +1,472 @@
+{
+ "indices": {
+  "stiff_tie": {
+   "formula": "E / ρ",
+   "unit": "GPa / (Mg/m³)",
+   "slope": 1.0,
+   "values": {
+    "Silicon Carbide (sintered)": 132.25806451612902,
+    "Alumina Al2O3 (99.5%)": 96.40102827763496,
+    "Silicon Nitride (hot pressed)": 92.12121212121212,
+    "CFRP unidirectional (0 deg)": 84.375,
+    "CFRP quasi-isotropic": 38.70967741935484,
+    "Zirconia Y-TZP": 33.88429752066116,
+    "Soda-Lime Glass": 27.6,
+    "AISI 1020 Steel (hot rolled)": 26.30241423125794,
+    "AISI 4140 Steel (normalized)": 26.114649681528665,
+    "Titanium Ti-6Al-4V (annealed)": 25.733634311512418,
+    "Aluminum 7075-T6": 25.622775800711743,
+    "Aluminum 6061-T6": 25.555555555555554,
+    "Magnesium AZ31B (extruded)": 25.423728813559322,
+    "Inconel 718 (aged)": 24.420024420024422,
+    "AISI 304 Stainless Steel (annealed)": 24.125,
+    "Ductile Iron 65-45-12": 23.802816901408452,
+    "GFRP (E-glass / epoxy)": 13.157894736842106,
+    "Brass 70Cu-30Zn (annealed)": 12.895662368112545,
+    "Copper C11000 (annealed)": 12.304250559284117,
+    "PEEK": 2.769230769230769,
+    "PMMA (acrylic)": 2.5210084033613445,
+    "Nylon 6,6 (dry)": 2.456140350877193,
+    "PVC (rigid)": 2.142857142857143,
+    "Polycarbonate (PC)": 2.0,
+    "Polypropylene (PP)": 1.6574585635359116,
+    "HDPE": 1.0416666666666667
+   }
+  },
+  "stiff_beam": {
+   "formula": "E^½ / ρ",
+   "unit": "GPa^½ / (Mg/m³)",
+   "slope": 2.0,
+   "values": {
+    "CFRP unidirectional (0 deg)": 7.261843774138906,
+    "Silicon Carbide (sintered)": 6.5317602359085765,
+    "Silicon Nitride (hot pressed)": 5.283513870958393,
+    "CFRP quasi-isotropic": 4.9973978660740865,
+    "Alumina Al2O3 (99.5%)": 4.978127694354006,
+    "Magnesium AZ31B (extruded)": 3.7899457245759147,
+    "Soda-Lime Glass": 3.3226495451672298,
+    "Aluminum 6061-T6": 3.076527356636324,
+    "Aluminum 7075-T6": 3.0196730869176402,
+    "GFRP (E-glass / epoxy)": 2.6315789473684212,
+    "Titanium Ti-6Al-4V (annealed)": 2.4101756776594385,
+    "Zirconia Y-TZP": 2.3665819939299757,
+    "Ductile Iron 65-45-12": 1.8309859154929577,
+    "AISI 1020 Steel (hot rolled)": 1.828144163905738,
+    "AISI 4140 Steel (normalized)": 1.8239262500988986,
+    "AISI 304 Stainless Steel (annealed)": 1.7365554986812255,
+    "Inconel 718 (aged)": 1.7267564864140357,
+    "Nylon 6,6 (dry)": 1.4678246079545187,
+    "PEEK": 1.4595127662315597,
+    "PMMA (acrylic)": 1.4555048803099808,
+    "Polypropylene (PP)": 1.3533092501564519,
+    "Polycarbonate (PC)": 1.2909944487358058,
+    "PVC (rigid)": 1.2371791482634837,
+    "Brass 70Cu-30Zn (annealed)": 1.2295531631537533,
+    "Copper C11000 (annealed)": 1.1731642596981562,
+    "HDPE": 1.0416666666666667
+   }
+  },
+  "stiff_plate": {
+   "formula": "E^⅓ / ρ",
+   "unit": "GPa^⅓ / (Mg/m³)",
+   "slope": 3.0,
+   "values": {
+    "CFRP unidirectional (0 deg)": 3.206204900018806,
+    "CFRP quasi-isotropic": 2.5257210588186214,
+    "Silicon Carbide (sintered)": 2.3964383359505046,
+    "Silicon Nitride (hot pressed)": 2.0375608526054325,
+    "Magnesium AZ31B (extruded)": 2.009544239824894,
+    "Alumina Al2O3 (99.5%)": 1.8537912214748178,
+    "Soda-Lime Glass": 1.6406263718809388,
+    "GFRP (E-glass / epoxy)": 1.5389567043225612,
+    "Aluminum 6061-T6": 1.5190984924823507,
+    "Aluminum 7075-T6": 1.4804867067985081,
+    "Polypropylene (PP)": 1.2648776160810296,
+    "Nylon 6,6 (dry)": 1.2363681986078758,
+    "PMMA (acrylic)": 1.211974428829755,
+    "PEEK": 1.178937588297774,
+    "Polycarbonate (PC)": 1.1157215834702825,
+    "Titanium Ti-6Al-4V (annealed)": 1.0945389584288665,
+    "HDPE": 1.0416666666666667,
+    "PVC (rigid)": 1.0301782645052917,
+    "Zirconia Y-TZP": 0.9746063702430358,
+    "Ductile Iron 65-45-12": 0.7787006779829396,
+    "AISI 1020 Steel (hot rolled)": 0.7516495171157199,
+    "AISI 4140 Steel (normalized)": 0.7511297503146963,
+    "AISI 304 Stainless Steel (annealed)": 0.7223745706440161,
+    "Inconel 718 (aged)": 0.7140458457174276,
+    "Brass 70Cu-30Zn (annealed)": 0.5617139340050157,
+    "Copper C11000 (annealed)": 0.5359530041457253
+   }
+  },
+  "strong_tie": {
+   "formula": "σy / ρ",
+   "unit": "MPa / (Mg/m³)",
+   "slope": 1.0,
+   "values": {
+    "CFRP unidirectional (0 deg)": 937.5,
+    "CFRP quasi-isotropic": 354.83870967741933,
+    "Silicon Nitride (hot pressed)": 212.12121212121212,
+    "Titanium Ti-6Al-4V (annealed)": 198.64559819413094,
+    "GFRP (E-glass / epoxy)": 184.21052631578948,
+    "Aluminum 7075-T6": 179.0035587188612,
+    "Zirconia Y-TZP": 148.7603305785124,
+    "Silicon Carbide (sintered)": 145.16129032258064,
+    "Inconel 718 (aged)": 126.25152625152626,
+    "Magnesium AZ31B (extruded)": 112.99435028248587,
+    "Aluminum 6061-T6": 101.85185185185185,
+    "Alumina Al2O3 (99.5%)": 97.68637532133675,
+    "AISI 4140 Steel (normalized)": 83.43949044585987,
+    "PEEK": 76.92307692307692,
+    "PMMA (acrylic)": 58.82352941176471,
+    "Polycarbonate (PC)": 51.66666666666667,
+    "Nylon 6,6 (dry)": 48.245614035087726,
+    "AISI 1020 Steel (hot rolled)": 44.47268106734435,
+    "Ductile Iron 65-45-12": 43.66197183098592,
+    "Polypropylene (PP)": 38.67403314917127,
+    "PVC (rigid)": 32.142857142857146,
+    "Soda-Lime Glass": 27.6,
+    "HDPE": 27.083333333333336,
+    "AISI 304 Stainless Steel (annealed)": 26.875,
+    "Brass 70Cu-30Zn (annealed)": 8.792497069167645,
+    "Copper C11000 (annealed)": 7.718120805369128
+   }
+  },
+  "strong_beam": {
+   "formula": "σy^⅔ / ρ",
+   "unit": "MPa^⅔ / (Mg/m³)",
+   "slope": 1.5,
+   "values": {
+    "CFRP unidirectional (0 deg)": 81.89816856902799,
+    "CFRP quasi-isotropic": 43.30886093281654,
+    "GFRP (E-glass / epoxy)": 26.139168115243905,
+    "Silicon Nitride (hot pressed)": 23.89010655486437,
+    "Aluminum 7075-T6": 22.50810867976087,
+    "Titanium Ti-6Al-4V (annealed)": 20.72930406018559,
+    "Magnesium AZ31B (extruded)": 19.321762109341204,
+    "Silicon Carbide (sintered)": 18.94290794113966,
+    "PEEK": 16.572574538706792,
+    "Aluminum 6061-T6": 15.662389922435034,
+    "Zirconia Y-TZP": 15.40776449233318,
+    "PMMA (acrylic)": 14.273102960015214,
+    "Alumina Al2O3 (99.5%)": 13.48671343551969,
+    "Polycarbonate (PC)": 13.054088328315457,
+    "Nylon 6,6 (dry)": 12.686357384922038,
+    "Inconel 718 (aged)": 12.485227417788666,
+    "Polypropylene (PP)": 11.823066083592037,
+    "AISI 4140 Steel (normalized)": 9.607813035117687,
+    "HDPE": 9.14206557846784,
+    "PVC (rigid)": 9.036778556804457,
+    "Soda-Lime Glass": 6.729137230278032,
+    "Ductile Iron 65-45-12": 6.45133281603244,
+    "AISI 1020 Steel (hot rolled)": 6.3105996720410955,
+    "AISI 304 Stainless Steel (annealed)": 4.486100372265225,
+    "Brass 70Cu-30Zn (annealed)": 2.084931597004726,
+    "Copper C11000 (annealed)": 1.8817497847533646
+   }
+  },
+  "strong_plate": {
+   "formula": "σy^½ / ρ",
+   "unit": "MPa^½ / (Mg/m³)",
+   "slope": 2.0,
+   "values": {
+    "CFRP unidirectional (0 deg)": 24.206145913796355,
+    "CFRP quasi-isotropic": 15.130373418785258,
+    "GFRP (E-glass / epoxy)": 9.846466807299846,
+    "Silicon Nitride (hot pressed)": 8.017428215347245,
+    "Magnesium AZ31B (extruded)": 7.989907132051385,
+    "Aluminum 7075-T6": 7.981374196443347,
+    "PEEK": 7.692307692307692,
+    "PMMA (acrylic)": 7.030756525496433,
+    "Silicon Carbide (sintered)": 6.8429688501923955,
+    "Titanium Ti-6Al-4V (annealed)": 6.6963417490705766,
+    "Polycarbonate (PC)": 6.561673228343176,
+    "Polypropylene (PP)": 6.537104732706758,
+    "Nylon 6,6 (dry)": 6.505437269382161,
+    "Aluminum 6061-T6": 6.141897759917407,
+    "HDPE": 5.311478659992484,
+    "Alumina Al2O3 (99.5%)": 5.011205318667847,
+    "Zirconia Y-TZP": 4.958677685950414,
+    "PVC (rigid)": 4.79157423749955,
+    "Inconel 718 (aged)": 3.9262356998323633,
+    "Soda-Lime Glass": 3.3226495451672298,
+    "AISI 4140 Steel (normalized)": 3.260250673138784,
+    "Ductile Iron 65-45-12": 2.4798333607970435,
+    "AISI 1020 Steel (hot rolled)": 2.3771647946467227,
+    "AISI 304 Stainless Steel (annealed)": 1.8328597873268975,
+    "Brass 70Cu-30Zn (annealed)": 1.015270109946587,
+    "Copper C11000 (annealed)": 0.9291525573733865
+   }
+  },
+  "cheap_stiff_beam": {
+   "formula": "E^½ / Cv",
+   "unit": "GPa^½ / (USD/L)",
+   "slope": 2.0,
+   "values": {
+    "Soda-Lime Glass": 3.3226495451672298,
+    "AISI 1020 Steel (hot rolled)": 2.2851802048821725,
+    "Ductile Iron 65-45-12": 1.8309859154929577,
+    "AISI 4140 Steel (normalized)": 1.215950833399266,
+    "Aluminum 6061-T6": 1.0255091188787744,
+    "Polypropylene (PP)": 0.9666494643974657,
+    "PVC (rigid)": 0.9516762678949876,
+    "Magnesium AZ31B (extruded)": 0.84221016101687,
+    "HDPE": 0.8012820512820513,
+    "Aluminum 7075-T6": 0.6710384637594756,
+    "PMMA (acrylic)": 0.5822019521239924,
+    "AISI 304 Stainless Steel (annealed)": 0.4961587139089216,
+    "GFRP (E-glass / epoxy)": 0.4385964912280702,
+    "Nylon 6,6 (dry)": 0.4193784594155767,
+    "Polycarbonate (PC)": 0.36885555678165877,
+    "Alumina Al2O3 (99.5%)": 0.3318751796236004,
+    "Silicon Carbide (sintered)": 0.32658801179542885,
+    "Brass 70Cu-30Zn (annealed)": 0.17565045187910763,
+    "Copper C11000 (annealed)": 0.13035158441090625,
+    "CFRP unidirectional (0 deg)": 0.12103072956898177,
+    "Silicon Nitride (hot pressed)": 0.10567027741916786,
+    "CFRP quasi-isotropic": 0.08328996443456811,
+    "Titanium Ti-6Al-4V (annealed)": 0.0688621622188411,
+    "Zirconia Y-TZP": 0.05916454984824939,
+    "Inconel 718 (aged)": 0.043168912160350896,
+    "PEEK": 0.016216808513683997
+   }
+  },
+  "cheap_strong_beam": {
+   "formula": "σy^⅔ / Cv",
+   "unit": "MPa^⅔ / (USD/L)",
+   "slope": 1.5,
+   "values": {
+    "Polypropylene (PP)": 8.44504720256574,
+    "AISI 1020 Steel (hot rolled)": 7.888249590051369,
+    "HDPE": 7.032358137282953,
+    "PVC (rigid)": 6.951368120618812,
+    "Soda-Lime Glass": 6.729137230278032,
+    "Ductile Iron 65-45-12": 6.45133281603244,
+    "AISI 4140 Steel (normalized)": 6.4052086900784575,
+    "PMMA (acrylic)": 5.7092411840060855,
+    "Aluminum 6061-T6": 5.2207966408116775,
+    "Aluminum 7075-T6": 5.001801928835749,
+    "GFRP (E-glass / epoxy)": 4.356528019207318,
+    "Magnesium AZ31B (extruded)": 4.293724913186934,
+    "Polycarbonate (PC)": 3.7297395223758447,
+    "Nylon 6,6 (dry)": 3.6246735385491538,
+    "CFRP unidirectional (0 deg)": 1.3649694761504667,
+    "AISI 304 Stainless Steel (annealed)": 1.28174296350435,
+    "Silicon Carbide (sintered)": 0.9471453970569829,
+    "Alumina Al2O3 (99.5%)": 0.8991142290346459,
+    "CFRP quasi-isotropic": 0.7218143488802757,
+    "Titanium Ti-6Al-4V (annealed)": 0.592265830291017,
+    "Silicon Nitride (hot pressed)": 0.47780213109728736,
+    "Zirconia Y-TZP": 0.3851941123083295,
+    "Inconel 718 (aged)": 0.31213068544471667,
+    "Brass 70Cu-30Zn (annealed)": 0.29784737100067515,
+    "Copper C11000 (annealed)": 0.20908330941704054,
+    "PEEK": 0.18413971709674215
+   }
+  },
+  "cheap_strong_tie": {
+   "formula": "σy / Cv",
+   "unit": "MPa / (USD/L)",
+   "slope": 1.0,
+   "values": {
+    "AISI 4140 Steel (normalized)": 55.626326963906585,
+    "AISI 1020 Steel (hot rolled)": 55.59085133418043,
+    "Ductile Iron 65-45-12": 43.66197183098592,
+    "Aluminum 7075-T6": 39.778568604191385,
+    "Aluminum 6061-T6": 33.95061728395061,
+    "GFRP (E-glass / epoxy)": 30.701754385964914,
+    "Polypropylene (PP)": 27.624309392265197,
+    "Soda-Lime Glass": 27.6,
+    "Magnesium AZ31B (extruded)": 25.109855618330194,
+    "PVC (rigid)": 24.725274725274726,
+    "PMMA (acrylic)": 23.529411764705884,
+    "HDPE": 20.833333333333332,
+    "CFRP unidirectional (0 deg)": 15.625,
+    "Polycarbonate (PC)": 14.761904761904761,
+    "Nylon 6,6 (dry)": 13.784461152882207,
+    "AISI 304 Stainless Steel (annealed)": 7.678571428571429,
+    "Silicon Carbide (sintered)": 7.258064516129032,
+    "Alumina Al2O3 (99.5%)": 6.512425021422451,
+    "CFRP quasi-isotropic": 5.913978494623656,
+    "Titanium Ti-6Al-4V (annealed)": 5.675588519832313,
+    "Silicon Nitride (hot pressed)": 4.242424242424242,
+    "Zirconia Y-TZP": 3.71900826446281,
+    "Inconel 718 (aged)": 3.1562881562881566,
+    "Brass 70Cu-30Zn (annealed)": 1.256071009881092,
+    "Copper C11000 (annealed)": 0.8575689783743475,
+    "PEEK": 0.8547008547008547
+   }
+  }
+ },
+ "filters": [
+  {
+   "label": "strength>=200",
+   "classes": [
+    "Metal",
+    "Polymer",
+    "Ceramic",
+    "Composite"
+   ],
+   "ranges": {
+    "strength": [
+     200,
+     null
+    ]
+   },
+   "names": [
+    "AISI 1020 Steel (hot rolled)",
+    "AISI 304 Stainless Steel (annealed)",
+    "AISI 4140 Steel (normalized)",
+    "Alumina Al2O3 (99.5%)",
+    "Aluminum 6061-T6",
+    "Aluminum 7075-T6",
+    "CFRP quasi-isotropic",
+    "CFRP unidirectional (0 deg)",
+    "Ductile Iron 65-45-12",
+    "GFRP (E-glass / epoxy)",
+    "Inconel 718 (aged)",
+    "Magnesium AZ31B (extruded)",
+    "Silicon Carbide (sintered)",
+    "Silicon Nitride (hot pressed)",
+    "Titanium Ti-6Al-4V (annealed)",
+    "Zirconia Y-TZP"
+   ]
+  },
+  {
+   "label": "density<=3",
+   "classes": [
+    "Metal",
+    "Polymer",
+    "Ceramic",
+    "Composite"
+   ],
+   "ranges": {
+    "density": [
+     null,
+     3
+    ]
+   },
+   "names": [
+    "Aluminum 6061-T6",
+    "Aluminum 7075-T6",
+    "CFRP quasi-isotropic",
+    "CFRP unidirectional (0 deg)",
+    "GFRP (E-glass / epoxy)",
+    "HDPE",
+    "Magnesium AZ31B (extruded)",
+    "Nylon 6,6 (dry)",
+    "PEEK",
+    "PMMA (acrylic)",
+    "PVC (rigid)",
+    "Polycarbonate (PC)",
+    "Polypropylene (PP)",
+    "Soda-Lime Glass"
+   ]
+  },
+  {
+   "label": "cost<=5",
+   "classes": [
+    "Metal",
+    "Polymer",
+    "Ceramic",
+    "Composite"
+   ],
+   "ranges": {
+    "cost": [
+     null,
+     5
+    ]
+   },
+   "names": [
+    "AISI 1020 Steel (hot rolled)",
+    "AISI 304 Stainless Steel (annealed)",
+    "AISI 4140 Steel (normalized)",
+    "Aluminum 6061-T6",
+    "Aluminum 7075-T6",
+    "Ductile Iron 65-45-12",
+    "HDPE",
+    "Magnesium AZ31B (extruded)",
+    "Nylon 6,6 (dry)",
+    "PMMA (acrylic)",
+    "PVC (rigid)",
+    "Polycarbonate (PC)",
+    "Polypropylene (PP)",
+    "Soda-Lime Glass"
+   ]
+  },
+  {
+   "label": "metal+composite light strong",
+   "classes": [
+    "Metal",
+    "Composite"
+   ],
+   "ranges": {
+    "density": [
+     null,
+     3.0
+    ],
+    "strength": [
+     250,
+     null
+    ]
+   },
+   "names": [
+    "Aluminum 6061-T6",
+    "Aluminum 7075-T6",
+    "CFRP quasi-isotropic",
+    "CFRP unidirectional (0 deg)",
+    "GFRP (E-glass / epoxy)"
+   ]
+  },
+  {
+   "label": "polymers",
+   "classes": [
+    "Polymer"
+   ],
+   "ranges": {},
+   "names": [
+    "HDPE",
+    "Nylon 6,6 (dry)",
+    "PEEK",
+    "PMMA (acrylic)",
+    "PVC (rigid)",
+    "Polycarbonate (PC)",
+    "Polypropylene (PP)"
+   ]
+  },
+  {
+   "label": "impossible",
+   "classes": [
+    "Metal",
+    "Polymer",
+    "Ceramic",
+    "Composite"
+   ],
+   "ranges": {
+    "strength": [
+     1000000000000.0,
+     null
+    ]
+   },
+   "names": []
+  },
+  {
+   "label": "exact boundary",
+   "classes": [
+    "Metal",
+    "Polymer",
+    "Ceramic",
+    "Composite"
+   ],
+   "ranges": {
+    "strength": [
+     275,
+     275
+    ]
+   },
+   "names": [
+    "Aluminum 6061-T6"
+   ]
+  }
+ ]
+}
